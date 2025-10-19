@@ -1,0 +1,6 @@
+cd C:\Tech-Projects\fastapi-demo
+python -m pytest
+
+this worked why 
+$env:PYTHONPATH = "." 
+pytest
